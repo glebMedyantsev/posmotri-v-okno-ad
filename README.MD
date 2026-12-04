@@ -1,1 +1,0 @@
-https://github.com/glebMedyantsev/posmotri-v-okno-ad
